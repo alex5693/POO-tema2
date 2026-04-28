@@ -1,0 +1,11 @@
+10
+Popescu Ion 18 9.50 1 8.70 120
+Ionescu Ana 19 9.80 1 9.40 120
+Georgescu Mihai 20 8.20 1 7.10 120
+Marin Elena 21 9.00 2 9.20 120
+Vasilescu Dan 22 8.70 2 8.50 120
+Dumitrescu Maria 18 9.10 2 7.90 120
+Stan Andrei 19 8.40 3 8.80 30
+Radu Ioana 20 9.30 3 7.60 28
+Munteanu Vlad 21 7.90 3 6.90 25
+Tudor Alina 18 9.60 4 8.50 9.20
